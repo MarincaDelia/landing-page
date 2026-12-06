@@ -75,6 +75,11 @@ body{
     justify-content: center;
 }
 
+.hero-image img{
+    width: 550px;
+    height: 250px;
+}
+
 .information{
     display: flex;
     flex-direction: column;
