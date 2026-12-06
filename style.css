@@ -143,6 +143,7 @@ body{
     padding: 18px 150px ;
     color: #F9FAF8;
     margin-top: 75px;
+    margin-bottom: 75px;
 }
 .color-bg{
     background-color: #3882F6;
@@ -168,4 +169,11 @@ body{
 .color-bg p{
     margin-top: 0;
     color: #E5E7EB;
+}
+
+.footer{
+    background-color: #1F2937;
+    color: #E5E7EB;
+    text-align: center;
+    padding: 24px;
 }
