@@ -109,3 +109,35 @@ body{
     text-align: center;
     font-size: 18px;
 }
+
+.quote{
+    background-color: #E5E7EB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+    padding: 90px;
+}
+
+.quote div{
+    max-width: 780px;
+}
+
+.quote div p{
+    margin-bottom: 0;
+}
+
+.author{
+    font-weight: 900;
+    font-style: normal;
+    font-size: 24px;
+    text-align: right;
+}
+
+.class{
+    display: flex;
+}
