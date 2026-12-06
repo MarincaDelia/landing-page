@@ -8,7 +8,7 @@ body{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 18px 150px ;
+    padding: 18px 250px ;
 }
 
 .logo{
@@ -30,4 +30,46 @@ body{
     color: #E5E7EB;
     font-size: 18px;
     text-decoration: none;
+}
+
+.hero{
+    color: #E5E7EB;
+    background-color: #1F2937;
+    margin: 0;
+    padding: 100px 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+.header-hero{
+    font-weight: 900;
+    font-size: 48px;
+    color:#F9FAF8;
+    max-width: 400px;
+    margin-bottom: 0;
+}
+.hero p{
+    font-size: 18px;
+    max-width: 450px;
+    margin-top: 0;
+}
+
+.button{
+    background-color: #3882F6;
+    color: #F9FAF8;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 12px 40px;
+}
+
+.hero-image{
+    background-color: rgba(157, 156, 156, 0.911);
+    width: 550px;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
