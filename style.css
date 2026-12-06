@@ -73,3 +73,39 @@ body{
     align-items: center;
     justify-content: center;
 }
+
+.information{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 45px;
+}
+
+.information h2{
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+    margin-bottom: 50px;
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.box{
+    width: 160px;
+    height: 160px;
+    border: solid #3882F6;
+    border-radius: 20px;
+    border-width: 5px;
+    box-sizing: border-box;
+}
+.card-text{
+    color: rgb(78, 78, 78);
+    max-width: 170px;
+    text-align: center;
+    font-size: 18px;
+}
